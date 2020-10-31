@@ -6,7 +6,7 @@ https://github.com/HemantKumar01/ElectronMediaPlayer.git
 
 Or using git cli
 
-gh repo clone HemantKumar01/ElectronMediaPlayer
+`gh repo clone HemantKumar01/ElectronMediaPlayer`
 
 # ElectronMediaPlayer
 note -
